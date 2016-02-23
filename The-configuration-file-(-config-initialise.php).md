@@ -7,9 +7,9 @@ In this file you will find a lot of parameters :
 
 ## Information on BBD connexion and image root
 
-Description of the method that is used ton connect to the BDD.
+Description of the method that is used to connect to the BDD.
 
-First of all, we test if we are on a local server or not to define parameters for each server.
+First of all, we recover data of config file to initiliase constent for BDD connexion
 
 ### Constants for BDD connexion
 - DB_TYPE : define the type of BDD like MySQl, PostgreSQL...

@@ -9,7 +9,7 @@ $query = $dbc->select("titre")
 ```
 
 
-## insert examle
+## insert example
 ```php
 
 $dbc = \core\App::getDb();
@@ -24,7 +24,7 @@ $dbc->insert("titre", "test")
 ```
 
 
-## update examle
+## update example
 ```php
 
 $dbc = \core\App::getDb();

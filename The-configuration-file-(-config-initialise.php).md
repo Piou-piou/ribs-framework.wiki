@@ -1,17 +1,10 @@
 # The configuration file of Ribs
 
-In this file you will find a lot of parameters : 
-- Constant for the website's key
+### Information on BBD connexion and image root
 
-## Information on BBD connexion and image root
+This file will extratct all informations wich are contained in config.ini to use it on the website.
 
-Description of the method that is used to connect to the BDD.
-
-First of all, we recover data of config file to initiliase constent for BDD connexion
-
-## Other informations
-
-### Other root contants
+### Root contants
 
 The ohter contants are used to call controllers or require files.
 The contants wthis the keyword web are used only to call controllers or images.
